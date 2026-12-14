@@ -1,5 +1,5 @@
 context:
-  version: "0.3.3"
+  version: "0.3.4"
   python_min: "3.11"
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/spaday-regular-layout/spaday_regular_layout-${{ version }}.tar.gz
-  sha256: 20c9f59138ee485e1bbd7581e61650a445c2659f5d2a8d70338524043c20e364
+  sha256: 64f83cab75f8385abc742444385121d4acdc1dbf68a384092f404efa91b70b6c
 
 build:
   number: 0
